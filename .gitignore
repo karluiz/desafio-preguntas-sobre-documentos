@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+!.env.example
+# Índices y cachés que construyas: se regeneran, no se versionan.
+.cache/
+*.index
+*.egg-info/
